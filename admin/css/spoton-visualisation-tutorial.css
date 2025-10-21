@@ -1,0 +1,269 @@
+/* Modern Tutorial Page Styles */
+.spoton-tutorial-wrap {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.spoton-tutorial-header {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 40px;
+    border-radius: 16px;
+    margin-bottom: 30px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.spoton-tutorial-header h1 {
+    margin: 0 0 10px 0;
+    font-size: 2.5em;
+    font-weight: 700;
+}
+
+.spoton-tutorial-header p {
+    margin: 0;
+    font-size: 1.2em;
+    opacity: 0.9;
+}
+
+.spoton-tutorial-nav {
+    background: white;
+    border: 1px solid #e1e5e9;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 30px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.spoton-tutorial-nav h3 {
+    margin: 0 0 15px 0;
+    color: #2c3e50;
+    font-size: 1.3em;
+}
+
+.spoton-nav-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+}
+
+.spoton-nav-item {
+    padding: 15px;
+    background: #f8f9fa;
+    border-radius: 8px;
+    text-decoration: none;
+    color: #495057;
+    transition: all 0.2s ease;
+    border-left: 4px solid #667eea;
+}
+
+.spoton-nav-item:hover {
+    background: #e3f2fd;
+    transform: translateY(-2px);
+    text-decoration: none;
+    color: #1976d2;
+}
+
+.spoton-tutorial-section {
+    background: white;
+    border: 1px solid #e1e5e9;
+    border-radius: 12px;
+    margin-bottom: 30px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.spoton-section-header {
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+    padding: 25px;
+    border-bottom: 1px solid #e1e5e9;
+}
+
+.spoton-section-header h2 {
+    margin: 0;
+    color: #2c3e50;
+    font-size: 1.8em;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.spoton-section-content {
+    padding: 30px;
+}
+
+.spoton-code-block {
+    background: #2d3748;
+    color: #e2e8f0;
+    padding: 20px;
+    border-radius: 8px;
+    font-family: 'Monaco', 'Consolas', monospace;
+    margin: 15px 0;
+    position: relative;
+    overflow-x: auto;
+}
+
+.spoton-copy-button {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: #667eea;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.spoton-copy-button:hover {
+    background: #5a67d8;
+}
+
+.spoton-parameter-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.spoton-parameter-table th {
+    background: #667eea;
+    color: white;
+    padding: 15px;
+    text-align: left;
+    font-weight: 600;
+}
+
+.spoton-parameter-table td {
+    padding: 15px;
+    border-bottom: 1px solid #e1e5e9;
+    vertical-align: top;
+}
+
+.spoton-parameter-table tr:nth-child(even) {
+    background: #f8f9fa;
+}
+
+.spoton-parameter-table tr:hover {
+    background: #e3f2fd;
+}
+
+.spoton-param-name {
+    font-family: 'Monaco', 'Consolas', monospace;
+    font-weight: 600;
+    color: #e83e8c;
+    background: #f8f9fa;
+    padding: 4px 8px;
+    border-radius: 4px;
+}
+
+.spoton-param-default {
+    font-family: 'Monaco', 'Consolas', monospace;
+    color: #28a745;
+    font-size: 0.9em;
+}
+
+.spoton-example-showcase {
+    background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+    color: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin: 20px 0;
+}
+
+.spoton-example-showcase h4 {
+    margin: 0 0 15px 0;
+    font-size: 1.3em;
+}
+
+.spoton-tips-box {
+    background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);
+    color: #1a202c;
+    padding: 20px;
+    border-radius: 12px;
+    margin: 20px 0;
+}
+
+.spoton-tips-box h4 {
+    margin: 0 0 10px 0;
+    font-weight: 600;
+}
+
+.spoton-warning-box {
+    background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);
+    color: #1a202c;
+    padding: 20px;
+    border-radius: 12px;
+    margin: 20px 0;
+}
+
+.spoton-step-counter {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    background: #667eea;
+    color: white;
+    border-radius: 50%;
+    font-weight: 600;
+    margin-right: 10px;
+}
+
+.spoton-feature-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    margin: 20px 0;
+}
+
+.spoton-feature-card {
+    background: white;
+    border: 1px solid #e1e5e9;
+    border-radius: 8px;
+    padding: 20px;
+    text-align: center;
+    transition: transform 0.2s ease;
+}
+
+.spoton-feature-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+.spoton-feature-icon {
+    font-size: 2.5em;
+    margin-bottom: 15px;
+}
+
+@media (max-width: 768px) {
+    .spoton-tutorial-wrap {
+        padding: 10px;
+    }
+    
+    .spoton-tutorial-header {
+        padding: 20px;
+    }
+    
+    .spoton-tutorial-header h1 {
+        font-size: 2em;
+    }
+    
+    .spoton-nav-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .spoton-parameter-table {
+        font-size: 14px;
+    }
+    
+    .spoton-parameter-table th,
+    .spoton-parameter-table td {
+        padding: 10px;
+    }
+}

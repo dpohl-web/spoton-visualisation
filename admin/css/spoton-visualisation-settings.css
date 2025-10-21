@@ -1,0 +1,553 @@
+/* Modern SpotOn Settings Page Styles */
+.spoton-settings-wrap {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 20px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+/* Header Section */
+.spoton-settings-header {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 40px;
+    border-radius: 16px;
+    margin-bottom: 30px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.spoton-settings-header h1 {
+    margin: 0 0 10px 0;
+    font-size: 2.2em;
+    font-weight: 700;
+}
+
+.spoton-settings-header .notice {
+    color: #000;
+}
+
+.spoton-settings-subtitle {
+    margin: 0;
+    font-size: 1.1em;
+    opacity: 0.9;
+    font-weight: 400;
+}
+
+/* Main Container */
+.spoton-settings-container {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 30px;
+    margin-top: 0;
+}
+
+/* Section Headers */
+.spoton-section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 25px;
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+    border-radius: 12px 12px 0 0;
+    border-bottom: 1px solid #e1e5e9;
+}
+
+.spoton-section-header h2 {
+    margin: 0;
+    color: #2c3e50;
+    font-size: 1.4em;
+    font-weight: 600;
+}
+
+.spoton-config-count,
+.spoton-section-badge {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* Configuration Cards */
+.spoton-existing-configs,
+.spoton-new-config {
+    background: white;
+    border: 1px solid #e1e5e9;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    transition: all 0.3s ease;
+}
+
+.spoton-configs-content,
+.spoton-form-content {
+    padding: 0;
+}
+
+/* Empty State */
+.spoton-empty-state {
+    text-align: center;
+    padding: 60px 30px;
+    color: #6c757d;
+}
+
+.spoton-empty-icon {
+    font-size: 4em;
+    margin-bottom: 20px;
+    opacity: 0.6;
+}
+
+.spoton-empty-state h3 {
+    margin: 0 0 10px 0;
+    color: #495057;
+    font-size: 1.3em;
+}
+
+.spoton-empty-state p {
+    margin: 0;
+    font-size: 1em;
+    line-height: 1.5;
+}
+
+/* Configuration Grid */
+.spoton-configs-grid {
+    display: grid;
+    gap: 20px;
+    padding: 25px;
+}
+
+/* Individual Config Card */
+.spoton-config-card {
+    background: white;
+    border: 1px solid #e9ecef;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.spoton-config-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 30px rgba(0,0,0,0.12);
+    border-color: #667eea;
+}
+
+.spoton-config-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+    border-bottom: 1px solid #e9ecef;
+}
+
+.spoton-config-name {
+    margin: 0;
+    color: #2c3e50;
+    font-size: 1.2em;
+    font-weight: 600;
+}
+
+.spoton-config-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.spoton-action-btn {
+    width: 32px;
+    height: 32px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: all 0.2s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.spoton-edit-btn {
+    background: linear-gradient(135deg, #28a745 0%, #20c997 100%);
+    color: white;
+}
+
+.spoton-edit-btn:hover {
+    background: linear-gradient(135deg, #20c997 0%, #17a2b8 100%);
+    transform: scale(1.1);
+}
+
+.spoton-delete-btn {
+    background: linear-gradient(135deg, #dc3545 0%, #e83e8c 100%);
+    color: white;
+}
+
+.spoton-delete-btn:hover {
+    background: linear-gradient(135deg, #e83e8c 0%, #fd7e14 100%);
+    transform: scale(1.1);
+}
+
+.spoton-config-card-body {
+    padding: 20px;
+}
+
+.spoton-config-detail {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-bottom: 12px;
+}
+
+.spoton-detail-label {
+    font-weight: 600;
+    color: #495057;
+    min-width: 80px;
+    font-size: 14px;
+}
+
+.spoton-detail-value {
+    color: #6c757d;
+    font-size: 14px;
+    flex: 1;
+}
+
+.spoton-terms-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.spoton-term-badge {
+    background: linear-gradient(135deg, #6f42c1 0%, #e83e8c 100%);
+    color: white;
+    padding: 4px 8px;
+    border-radius: 12px;
+    font-size: 11px;
+    font-weight: 500;
+}
+
+.spoton-config-card-footer {
+    padding: 20px;
+    background: #f8f9fa;
+    border-top: 1px solid #e9ecef;
+}
+
+.spoton-shortcode-section {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.spoton-shortcode-label {
+    font-weight: 600;
+    color: #495057;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.spoton-shortcode-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.spoton-shortcode-display {
+    flex: 1;
+    background: #2d3748;
+    color: #e2e8f0;
+    padding: 12px;
+    border-radius: 6px;
+    font-family: 'Monaco', 'Consolas', monospace;
+    font-size: 12px;
+    border: none;
+}
+
+.spoton-copy-btn {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border: none;
+    padding: 12px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: 500;
+    transition: all 0.2s ease;
+    white-space: nowrap;
+}
+
+.spoton-copy-btn:hover {
+    background: linear-gradient(135deg, #764ba2 0%, #667eea 100%);
+    transform: translateY(-2px);
+}
+
+/* Form Styling */
+.spoton-config-form {
+    padding: 25px;
+}
+
+.spoton-form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.spoton-form-field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.spoton-form-field.spoton-full-width {
+    grid-column: 1 / -1;
+}
+
+.spoton-form-label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 600;
+    color: #2c3e50;
+    font-size: 14px;
+}
+
+.spoton-label-icon {
+    font-size: 16px;
+}
+
+.spoton-required {
+    color: #dc3545;
+    font-weight: 700;
+}
+
+.spoton-form-input,
+.spoton-form-select {
+    padding: 12px 16px;
+    border: 2px solid #e9ecef;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: all 0.2s ease;
+    background: white;
+    font-family: inherit;
+}
+
+.spoton-form-input:focus,
+.spoton-form-select:focus {
+    outline: none;
+    border-color: #667eea;
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.spoton-multi-select {
+    min-height: 100px;
+}
+
+.spoton-form-description {
+    margin: 0;
+    color: #6c757d;
+    font-size: 12px;
+    font-style: italic;
+}
+
+/* Form Actions */
+.spoton-form-actions {
+    display: flex;
+    gap: 15px;
+    padding-top: 20px;
+    border-top: 1px solid #e9ecef;
+}
+
+.spoton-primary-btn,
+.spoton-secondary-btn {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    text-decoration: none;
+}
+
+.spoton-primary-btn {
+    background: linear-gradient(135deg, #28a745 0%, #20c997 100%);
+    color: white;
+    flex: 1;
+}
+
+.spoton-primary-btn:hover {
+    background: linear-gradient(135deg, #20c997 0%, #17a2b8 100%);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(40, 167, 69, 0.3);
+}
+
+.spoton-secondary-btn {
+    background: transparent;
+    color: #6c757d;
+    border: 2px solid #e9ecef;
+}
+
+.spoton-secondary-btn:hover {
+    background: #f8f9fa;
+    border-color: #dee2e6;
+    color: #495057;
+}
+
+.spoton-btn-icon {
+    font-size: 16px;
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+    .spoton-settings-container {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    .spoton-settings-wrap {
+        padding: 10px;
+    }
+    
+    .spoton-settings-header {
+        padding: 25px 20px;
+        text-align: left;
+    }
+    
+    .spoton-settings-header h1 {
+        font-size: 1.8em;
+    }
+    
+    .spoton-section-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+        padding: 15px 20px;
+    }
+    
+    .spoton-form-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+    
+    .spoton-config-card-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+    
+    .spoton-config-actions {
+        align-self: flex-end;
+    }
+    
+    .spoton-shortcode-container {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    
+    .spoton-form-actions {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 480px) {
+    .spoton-configs-grid {
+        padding: 15px;
+    }
+    
+    .spoton-config-card-header,
+    .spoton-config-card-body,
+    .spoton-config-card-footer {
+        padding: 15px;
+    }
+    
+    .spoton-config-form {
+        padding: 15px;
+    }
+    
+    .spoton-empty-state {
+        padding: 40px 20px;
+    }
+    
+    .spoton-empty-icon {
+        font-size: 3em;
+    }
+}
+
+/* Loading States */
+.spoton-config-card.loading {
+    opacity: 0.6;
+    pointer-events: none;
+}
+
+.spoton-form-field.loading .spoton-form-input,
+.spoton-form-field.loading .spoton-form-select {
+    background: #f8f9fa;
+    cursor: not-allowed;
+}
+
+/* Success/Error States */
+.spoton-success-message {
+    background: linear-gradient(135deg, #d4edda 0%, #c3e6cb 100%);
+    color: #155724;
+    padding: 12px 16px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+    border-left: 4px solid #28a745;
+}
+
+.spoton-error-message {
+    background: linear-gradient(135deg, #f8d7da 0%, #f5c6cb 100%);
+    color: #721c24;
+    padding: 12px 16px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+    border-left: 4px solid #dc3545;
+}
+
+/* Copy Button Animation */
+.spoton-copy-btn.copied {
+    background: linear-gradient(135deg, #28a745 0%, #20c997 100%) !important;
+    transform: scale(0.95);
+}
+
+.spoton-copy-btn.copied::after {
+    content: ' ✓';
+}
+
+/* Accessibility Improvements */
+.spoton-action-btn:focus,
+.spoton-copy-btn:focus,
+.spoton-primary-btn:focus,
+.spoton-secondary-btn:focus {
+    outline: 2px solid #667eea;
+    outline-offset: 2px;
+}
+
+.spoton-form-input:focus,
+.spoton-form-select:focus {
+    outline: none;
+}
+
+/* Print Styles */
+@media print {
+    .spoton-config-actions,
+    .spoton-form-actions,
+    .spoton-copy-btn {
+        display: none !important;
+    }
+    
+    .spoton-config-card {
+        break-inside: avoid;
+        box-shadow: none;
+        border: 1px solid #000;
+    }
+}

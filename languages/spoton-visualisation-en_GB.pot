@@ -1,0 +1,187 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: spoton-visualisation\n"
+"POT-Creation-Date: 2025-04-03 11:41+0200\n"
+"PO-Revision-Date: 2024-03-08 13:11+0100\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: en_GB\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.4.4\n"
+"X-Poedit-Basepath: ..\n"
+"X-Poedit-KeywordsList: __;_e;_x;esc_html_e\n"
+"X-Poedit-SearchPath-0: .\n"
+"X-Poedit-SearchPathExcluded-0: languages\n"
+
+#: admin/class-spoton-visualisation-admin.php:165
+#, php-format
+msgid "The email address \"%s\" is invalid. The rest of the form has been saved correctly."
+msgstr ""
+
+#: admin/class-spoton-visualisation-admin.php:187
+#: admin/class-spoton-visualisation-admin.php:188
+#: admin/class-spoton-visualisation-admin.php:196
+#: admin/class-spoton-visualisation-admin.php:197
+msgid "Mailman Newsletter"
+msgstr ""
+
+#: admin/class-spoton-visualisation-admin.php:214
+msgid "Mailman 3 Plugin Settings"
+msgstr ""
+
+#: admin/class-spoton-visualisation-admin.php:221
+msgid "You can use the following shortcode in a page:"
+msgstr ""
+
+#: admin/class-spoton-visualisation-admin.php:234
+msgid ""
+"You always have to use the wrapper and at least one inner nested shortcode. The outer one "
+"is to build the complete form. The inner one is for one newsletter. If you use only one "
+"inner shortcode, only the input field for the e-mail address of the subscriber is shown in "
+"the form."
+msgstr ""
+
+#: admin/class-spoton-visualisation-admin.php:235
+msgid ""
+"If you want to use more inner shortcodes for more than one newsletter, checkboxes are shown "
+"to let the user choose the one he wants to use."
+msgstr ""
+
+#: admin/class-spoton-visualisation-admin.php:236
+msgid ""
+"You can edit the \"<b>label</b>\" of the [spoton_visualisation_wrapper][/"
+"spoton_visualisation_wrapper] shortcode. This is written next to the input "
+"field for the e-mail address of the subscriber."
+msgstr ""
+
+#: admin/class-spoton-visualisation-admin.php:237
+msgid ""
+"You also can edit the \"<b>button_text</b>\" of the "
+"[spoton_visualisation_wrapper][/spoton_visualisation_wrapper] "
+"shortcode. This is written in the button to send the form."
+msgstr ""
+
+#: admin/class-spoton-visualisation-admin.php:238
+msgid ""
+"You also can edit the \"<b>use_captcha</b>\" of the "
+"[spoton_visualisation_wrapper][/spoton_visualisation_wrapper] "
+"shortcode. Use \"1\" for using recaptcha and \"0\" for not using recaptcha. You don`t have "
+"to use recaptcha but it is recommended. Please do not forget to insert the google secret "
+"and sitekey for invisible recaptcha v2 in the settings."
+msgstr ""
+
+#: admin/class-spoton-visualisation-admin.php:239
+msgid ""
+"You can edit the \"<b>label</b>\" and \"<b>subscribe_address</b>\" values from the inner "
+"[spoton_visualisation] shortcode. Please use the number next to the "
+"newsletter address shown here in the settings page as value for the subscribe_address "
+"variable."
+msgstr ""
+
+#: admin/class-spoton-visualisation-admin.php:244
+msgid ""
+"Please do not use more then one forms with recaptcha on the same page. This will result in "
+"problems with the recaptcha."
+msgstr ""
+
+#: admin/class-spoton-visualisation-admin.php:245
+msgid ""
+"As Mailman Maillist Address you need the full email adress for the subscription: "
+"\"(listname)-join@three.p2n.de\". Replace (listname) with the name of your list."
+msgstr ""
+
+#: admin/class-spoton-visualisation-admin.php:250
+msgid "Google Recaptcha Settings"
+msgstr ""
+
+#: admin/class-spoton-visualisation-admin.php:253
+msgid "Recaptcha Secret Key"
+msgstr ""
+
+#: admin/class-spoton-visualisation-admin.php:259
+msgid "Recaptcha Sitekey"
+msgstr ""
+
+#: admin/class-spoton-visualisation-admin.php:264
+msgid "Newsletter Addresses"
+msgstr ""
+
+#: admin/class-spoton-visualisation-admin.php:267
+msgid "Mailman Maillist Address(es)"
+msgstr ""
+
+#: public/class-spoton-visualisation-public-shortcodes.php:116
+msgid "subscribe"
+msgstr ""
+
+#: public/class-spoton-visualisation-public-shortcodes.php:118
+msgid "E-mail"
+msgstr ""
+
+#: public/class-spoton-visualisation-public.php:91
+msgid "Send report"
+msgstr ""
+
+#: public/class-spoton-visualisation-public.php:92
+msgid "Sorry, something went wrong. Please try again."
+msgstr ""
+
+#: public/class-spoton-visualisation-public.php:131
+#: public/class-spoton-visualisation-public.php:143
+msgid "Email field is missing."
+msgstr ""
+
+#: public/class-spoton-visualisation-public.php:137
+msgid "No newsletter address is selected."
+msgstr ""
+
+#: public/class-spoton-visualisation-public.php:150
+msgid "Captcha response token is missing."
+msgstr ""
+
+#: public/class-spoton-visualisation-public.php:158
+msgid "Please enter a valid e-mail address!"
+msgstr ""
+
+#: public/class-spoton-visualisation-public.php:164
+msgid "Max 100 characters allowed!"
+msgstr ""
+
+#: public/class-spoton-visualisation-public.php:177
+msgid "Error contacting captcha server: "
+msgstr ""
+
+#: public/class-spoton-visualisation-public.php:184
+msgid "There is a problem with the captcha answer. Please try again!"
+msgstr ""
+
+#: public/class-spoton-visualisation-public.php:197
+msgid "Missing newsletter addresses to subscribe!"
+msgstr ""
+
+#: public/class-spoton-visualisation-public.php:206
+msgid ""
+"There is a problem with the newsletter email address. Please contact the administrator!"
+msgstr ""
+
+#: public/class-spoton-visualisation-public.php:213
+msgid "There is a problem contacting the newsletter server. Please try again later!"
+msgstr ""
+
+#: public/class-spoton-visualisation-public.php:219
+msgid ""
+"The request has been sent successfully. To confirm your e-mail address, please follow the "
+"instructions in the e-mail you have just received. If you have not received an e-mail, "
+"please also check your spam folder."
+msgstr ""
+
+#: public/js/spoton-visualisation-public.js:46
+msgid "You must add text to the required field!"
+msgstr ""
+
+#: public/js/spoton-visualisation-public.js:53
+msgid "No Newsletter address is provided. Please contact the administrator."
+msgstr ""

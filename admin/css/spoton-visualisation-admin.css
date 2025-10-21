@@ -1,0 +1,494 @@
+/**
+ * All of the CSS for your admin-specific functionality should be
+ * included in this file.
+ */
+
+ .spoton-marker-logo-metabox {
+    padding: 0;
+}
+
+.spoton-marker-logo-preview {
+    margin-bottom: 12px;
+    text-align: center;
+}
+
+.spoton-marker-logo-image {
+    width: 100%;
+    max-width: 150px;
+    height: auto;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 4px;
+    background-color: #fff;
+}
+
+.spoton-marker-logo-buttons {
+    margin-bottom: 15px;
+}
+
+.spoton-marker-logo-buttons .button {
+    margin-right: 8px;
+}
+
+.spoton-marker-logo-usage {
+    border-top: 1px solid #e1e1e1;
+    padding-top: 12px;
+}
+
+.spoton-checkbox-label {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.spoton-use-logo-checkbox {
+    margin: 0 !important;
+    flex-shrink: 0;
+}
+
+.spoton-logo-description {
+    margin-top: 6px !important;
+    margin-left: 20px;
+    font-style: italic;
+    color: #666;
+}
+
+/* Loading state */
+.spoton-marker-logo-metabox.loading .spoton-marker-logo-buttons .button {
+    opacity: 0.6;
+    pointer-events: none;
+}
+
+/* Error state */
+.spoton-logo-error {
+    color: #d63638;
+    font-size: 12px;
+    margin-top: 4px;
+}
+
+/* Success state */
+.spoton-logo-success {
+    color: #00a32a;
+    font-size: 12px;
+    margin-top: 4px;
+}
+
+/* Universal Meta Box Styles */
+.spoton-universal-meta-container {
+    margin: 10px 0;
+}
+
+.spoton-coordinates-section,
+.spoton-marker-section {
+    margin-bottom: 20px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #e1e1e1;
+}
+
+.spoton-coordinates-section:last-child,
+.spoton-marker-section:last-child {
+    border-bottom: none;
+}
+
+.spoton-marker-preview {
+    margin: 10px 0;
+}
+
+.spoton-marker-preview-image {
+    max-width: 100px;
+    height: auto;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+/* Post Type Map Styles */
+.spoton-post-type-map-container {
+    margin: 20px 0;
+    border: 1px solid #e1e1e1;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.spoton-map-header {
+    background: #f8f9fa;
+    padding: 15px 20px;
+    border-bottom: 1px solid #e1e1e1;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.spoton-map-header h3 {
+    margin: 0;
+    color: #333;
+}
+
+.spoton-map-info {
+    font-size: 14px;
+    color: #666;
+}
+
+.spoton-posts-count {
+    font-weight: bold;
+    color: #0073aa;
+}
+
+.spoton-post-type-map {
+    border-bottom: 1px solid #e1e1e1;
+}
+
+/* Posts List Styles */
+.spoton-posts-list {
+    padding: 20px;
+    background: #fafafa;
+}
+
+.spoton-posts-list h4 {
+    margin-top: 0;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.spoton-posts-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 15px;
+}
+
+.spoton-post-item {
+    background: #fff;
+    border: 1px solid #e1e1e1;
+    border-radius: 6px;
+    padding: 15px;
+    transition: box-shadow 0.2s ease;
+}
+
+.spoton-post-item:hover {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.spoton-post-item h5 {
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.spoton-post-item h5 a {
+    color: #0073aa;
+    text-decoration: none;
+}
+
+.spoton-post-item h5 a:hover {
+    text-decoration: underline;
+}
+
+.spoton-post-excerpt {
+    color: #666;
+    font-size: 14px;
+    line-height: 1.5;
+    margin-bottom: 10px;
+}
+
+.spoton-post-actions {
+    margin-top: 15px;
+}
+
+.spoton-zoom-to-post {
+    background: #0073aa;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 12px;
+    transition: background-color 0.2s ease;
+}
+
+.spoton-zoom-to-post:hover {
+    background: #005a87;
+}
+
+/* Popup Styles */
+.spoton-post-popup {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.spoton-post-popup h4 {
+    margin-top: 0;
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+.spoton-post-popup h4 a {
+    color: #0073aa;
+    text-decoration: none;
+}
+
+.spoton-post-popup h4 a:hover {
+    text-decoration: underline;
+}
+
+.spoton-post-excerpt {
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.spoton-post-meta {
+    margin-bottom: 10px;
+}
+
+.spoton-popup-actions {
+    text-align: center;
+}
+
+.spoton-popup-link {
+    display: inline-block;
+    padding: 6px 12px;
+    background: #0073aa;
+    color: white;
+    text-decoration: none;
+    border-radius: 3px;
+    font-size: 12px;
+    transition: background-color 0.2s;
+}
+
+.spoton-popup-link:hover {
+    background: #005a87;
+    color: white;
+}
+
+/* Image error styling */
+.spoton-image-error {
+    padding: 10px;
+    border: 1px dashed #ccc;
+    background: #f9f9f9;
+    text-align: center;
+    color: #666;
+}
+
+.spoton-image-error p {
+    margin: 0 0 5px 0;
+    font-weight: bold;
+}
+
+.spoton-image-error small {
+    font-size: 11px;
+    word-break: break-all;
+}
+
+/* Enhanced marker preview */
+.spoton-marker-preview-image {
+    max-width: 100px;
+    max-height: 100px;
+    height: auto;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* Meta Box Styling */
+.spoton-universal-meta-container {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.spoton-map-visibility-section {
+    border: 2px solid #0073aa;
+    border-radius: 8px;
+    padding: 16px;
+    margin-bottom: 20px;
+    background: linear-gradient(135deg, #f0f8ff 0%, #e3f2fd 100%);
+    position: relative;
+}
+
+.spoton-map-visibility-section::before {
+    content: "🗺️";
+    position: absolute;
+    top: -10px;
+    right: 16px;
+    background: white;
+    padding: 0 8px;
+    font-size: 18px;
+}
+
+.spoton-map-visibility-section h4 {
+    margin: 0 0 12px 0;
+    color: #0073aa;
+    font-weight: 600;
+    font-size: 16px;
+}
+
+.spoton-map-visibility-section label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 500;
+    color: #1a1a1a;
+    cursor: pointer;
+}
+
+.spoton-map-visibility-section input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    accent-color: #0073aa;
+}
+
+.spoton-address-section,
+.spoton-coordinates-section,
+.spoton-marker-section {
+    margin-bottom: 24px;
+    padding: 16px;
+    background: #fafafa;
+    border-radius: 6px;
+    border: 1px solid #e1e1e1;
+}
+
+.spoton-address-section h4,
+.spoton-coordinates-section h4,
+.spoton-marker-section h4 {
+    margin: 0 0 16px 0;
+    color: #1a1a1a;
+    font-size: 15px;
+    font-weight: 600;
+    padding-bottom: 8px;
+    border-bottom: 2px solid #0073aa;
+}
+
+.spoton-marker-preview {
+    margin: 12px 0;
+    min-height: 80px;
+    border: 2px dashed #ccc;
+    padding: 16px;
+    text-align: center;
+    background: white;
+    border-radius: 6px;
+    transition: all 0.2s ease;
+}
+
+.spoton-marker-preview:hover {
+    border-color: #0073aa;
+    background: #f9f9f9;
+}
+
+.spoton-marker-preview-image {
+    max-width: 80px;
+    height: auto;
+    border-radius: 4px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.spoton-no-marker {
+    color: #666;
+    font-style: italic;
+    font-size: 14px;
+}
+
+.spoton-marker-actions {
+    display: flex;
+    gap: 8px;
+    margin: 12px 0;
+}
+
+.spoton-marker-actions .button {
+    flex: 1;
+    padding: 8px 12px;
+    font-size: 13px;
+}
+
+#spoton-maplocation {
+    border: 2px solid #e1e1e1;
+    border-radius: 6px;
+    background: #f5f5f5;
+    position: relative;
+}
+
+#spoton-maplocation::before {
+    content: "Interactive Map";
+    position: absolute;
+    top: 8px;
+    left: 8px;
+    background: rgba(0, 0, 0, 0.7);
+    color: white;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 11px;
+    z-index: 1000;
+    pointer-events: none;
+}
+
+/* Button Styling */
+#spoton-refresh-map {
+    background: linear-gradient(135deg, #0073aa 0%, #005a87 100%);
+    border: none;
+    color: white;
+    padding: 10px 16px;
+    border-radius: 6px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    width: 100%;
+}
+
+#spoton-refresh-map:hover {
+    background: linear-gradient(135deg, #005a87 0%, #004570 100%);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(0, 115, 170, 0.3);
+}
+
+#spoton-refresh-map:disabled {
+    background: #ccc;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+}
+
+/* Input Styling */
+.spoton-universal-meta-container input[type="text"],
+.spoton-universal-meta-container input[type="number"] {
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 8px 12px;
+    font-size: 14px;
+    transition: border-color 0.2s ease;
+}
+
+.spoton-universal-meta-container input[type="text"]:focus,
+.spoton-universal-meta-container input[type="number"]:focus {
+    border-color: #0073aa;
+    box-shadow: 0 0 0 2px rgba(0, 115, 170, 0.1);
+    outline: none;
+}
+
+/* Description Text */
+.spoton-universal-meta-container .description {
+    font-style: italic;
+    color: #666;
+    font-size: 13px;
+    margin-top: 6px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .spoton-posts-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .spoton-map-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .spoton-marker-actions {
+        flex-direction: column;
+    }
+    
+    .spoton-marker-actions .button {
+        flex: none;
+        width: 100%;
+    }
+}
